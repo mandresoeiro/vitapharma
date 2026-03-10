@@ -1,0 +1,24 @@
+site_name: VitaPharma ERP
+site_description: Laboratório de estudo e reconstrução do PharmaCore
+site_author: SoeiroTech
+
+theme:
+  name: material
+  language: pt-BR
+
+nav:
+  - Início: index.md
+  - Dia 01: dia-01.md
+
+  - Arquitetura:
+      - Debug VSCode: 02-arquitetura/debug-vscode.md
+      - Configuração VSCode: 02-arquitetura/vscode-configuration.md
+      - Extensions: 02-arquitetura/extensions.md
+      - Gitignore: 02-arquitetura/gitignore.md
+      - Variáveis de Ambiente: 02-arquitetura/environment-variables.md
+
+  - Ferramentas:
+      - Terminal:
+          - Navegação: 07-Ferramentas/terminal/navegacao.md
+          - Alias root: 07-Ferramentas/terminal/alias-root.md
+          - Aliases: 07-Ferramentas/terminal/aliases.md

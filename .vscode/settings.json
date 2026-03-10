@@ -1,0 +1,54 @@
+{
+  // 🎨 Aparência
+  "workbench.colorTheme": "Palenight Theme",
+  "workbench.iconTheme": "material-icon-theme",
+
+  // 🔤 Fonte
+  "editor.fontFamily": "JetBrains Mono, Fira Code, monospace",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+
+  // 🧼 Formatação
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // ESLint corrigindo automaticamente
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+
+  // 📂 Auto Save
+  "files.autoSave": "onFocusChange",
+
+  // Ocultar lixo visual
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/coverage": true
+  },
+
+  "explorer.confirmDelete": false,
+
+  // 🖥 Terminal
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "terminal.integrated.fontSize": 13,
+
+  // 🔄 Atualização automática de imports
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+
+  // 🧠 ESLint
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+
+  // 🐙 Git
+  "git.autofetch": true,
+  "git.enableSmartCommit": true
+}
